@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Abdoul Raouf Harouna</title>
+     <!-- style tailwind -->
+    <link href="css/Output.css" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { 50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#312e81' },
+                        dark: '#0f172a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark text-gray-100 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-dark/90 backdrop-blur-md z-50 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#" class="text-2xl font-bold text-white tracking-tight">&lt;<span class="text-primary-400">Dev</span> /&gt;</a>
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#accueil" class="hover:text-primary-400 transition">Accueil</a>
+                    <a href="#apropos" class="hover:text-primary-400 transition">À propos</a>
+                    <a href="#competences" class="hover:text-primary-400 transition">Compétences</a>
+                    <a href="#projets" class="hover:text-primary-400 transition">Projets</a>
+                    <a href="#contact" class="hover:text-primary-400 transition">Contact</a>
+                </div>
+                <button id="menu-btn" class="md:hidden text-gray-300 hover:text-white z-50 relative">
+                    <i id="menu-icon" class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-40 bg-dark/95 backdrop-blur-md hidden items-center justify-center">
+        <div class="flex flex-col items-center gap-8 text-2xl font-medium">
+            <a href="#accueil" class="hover:text-primary-400 transition" data-close>Accueil</a>
+            <a href="#apropos" class="hover:text-primary-400 transition" data-close>À propos</a>
+            <a href="#competences" class="hover:text-primary-400 transition" data-close>Compétences</a>
+            <a href="#projets" class="hover:text-primary-400 transition" data-close>Projets</a>
+            <a href="#contact" class="hover:text-primary-400 transition" data-close>Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section id="accueil" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-1/4 left-1/4 w-72 h-72 bg-primary-500 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-600 rounded-full blur-3xl"></div>
+        </div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <div class="mb-8 inline-block">
+                <div class="w-40 h-40 mx-auto rounded-full bg-gradient-to-br from-primary-400 to-purple-600 p-1">
+                    <img src="assets/Hero/Ma_Photo2.png" alt="Abdoul Raouf Harouna" class="w-full h-full rounded-full object-cover">
+                </div>
+            </div>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold mb-4">
+                Abdoul Raouf <span class="text-primary-400">Harouna</span>
+            </h1>
+            <p class="text-xl sm:text-2xl text-gray-400 mb-2">Développeur <span class="text-primary-300">FullStack</span></p>
+            <p class="text-gray-500 max-w-xl mx-auto mb-8">Je développe des applications web modernes avec Blazor, ASP.NET Core, Vue.js et JavaScript. J'aime concevoir des interfaces intuitives, développer des applications performantes et travailler sur des projets innovants.</p>
+            <div class="flex justify-center gap-4">
+                <a href="#projets" class="px-6 py-3 bg-primary-600 hover:bg-primary-500 rounded-lg font-medium transition shadow-lg shadow-primary-600/25"><i class="fas fa-code mr-2"></i>Voir mes projets</a>
+                <a href="assets/Cv/cv.pdf" download class="px-6 py-3 bg-gray-700 hover:bg-gray-600 rounded-lg font-medium transition"><i class="fas fa-download mr-2"></i>Télécharger CV</a>
+                <a href="#contact" class="px-6 py-3 border border-gray-600 hover:border-primary-400 hover:text-primary-400 rounded-lg font-medium transition"><i class="fas fa-envelope mr-2"></i>Me contacter</a>
+            </div>
+            <div class="flex justify-center gap-6 mt-10 text-gray-500">
+                <a href="https://github.com/AbdoulRaouf2005" target="_blank" class="hover:text-primary-400 text-2xl transition"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/abdoul-raouf-harouna-moussa-b39147342" target="_blank" class="hover:text-primary-400 text-2xl transition"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos" class="py-20 px-4">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">À <span class="text-primary-400">propos</span></h2>
+            <div class="w-20 h-1 bg-primary-500 mx-auto mb-12 rounded-full"></div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        Je suis <strong class="text-white">Abdoulraouf Harouna</strong>, étudiant en informatique et développeur Full Stack.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        Passionné par le développement web, j'aime concevoir des applications modernes qui offrent une expérience utilisateur fluide et agréable.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        Au cours de mes projets, j'ai travaillé avec des technologies telles que <strong class="text-primary-300">Blazor</strong>, <strong class="text-primary-300">ASP.NET Core</strong>, <strong class="text-primary-300">Vue.js</strong> et <strong class="text-primary-300">JavaScript</strong>, aussi bien sur le Frontend que sur le Backend.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed mb-6">
+                        Je participe également à un projet communautaire où j'occupe le rôle de <strong class="text-white">responsable Frontend</strong>, une expérience qui me permet de développer mes compétences techniques et de collaboration au sein d'une équipe.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="px-4 py-2 bg-gray-800 rounded-lg text-sm"><i class="fas fa-graduation-cap text-primary-400 mr-2"></i>Étudiant en informatique</div>
+                        <div class="px-4 py-2 bg-gray-800 rounded-lg text-sm"><i class="fas fa-map-pin text-primary-400 mr-2"></i>Niger</div>
+                        <div class="px-4 py-2 bg-gray-800 rounded-lg text-sm"><i class="fas fa-language text-primary-400 mr-2"></i>FR · EN</div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-2xl p-8 border border-gray-700">
+                    <h3 class="text-lg font-semibold mb-4"><i class="fas fa-quote-left text-primary-400 mr-2"></i>Mon objectif</h3>
+                    <p class="text-gray-400 italic leading-relaxed mb-4">
+                        "Mon objectif est de continuer à apprendre, relever de nouveaux défis et contribuer à la création de solutions numériques utiles et innovantes."
+                    </p>
+                    <div class="flex items-center gap-3 text-sm text-gray-500">
+                        <i class="fas fa-check-circle text-primary-400"></i>
+                        <span>Blazor · Vue.js · ASP.NET Core</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences" class="py-20 px-4 bg-gray-900/50">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">Mes <span class="text-primary-400">compétences</span></h2>
+            <div class="w-20 h-1 bg-primary-500 mx-auto mb-12 rounded-full"></div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 hover:border-primary-500 transition group">
+                    <div class="w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-600/40 transition">
+                        <i class="fas fa-code text-2xl text-primary-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-3">Frontend</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>HTML5</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>CSS3</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>JavaScript</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>Vue.js</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>Blazor WASM</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>Tailwind CSS</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 hover:border-primary-500 transition group">
+                    <div class="w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-600/40 transition">
+                        <i class="fas fa-server text-2xl text-primary-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-3">Backend & Langages</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>Node.js</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>JavaScript</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>C#</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>Python (base)</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 hover:border-primary-500 transition group">
+                    <div class="w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-600/40 transition">
+                        <i class="fas fa-database text-2xl text-primary-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-3">Base de données</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>MySQL</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>SQLite</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>Supabase</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 hover:border-primary-500 transition group">
+                    <div class="w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-600/40 transition">
+                        <i class="fas fa-tools text-2xl text-primary-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-3">Outils</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>Git</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>GitHub</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>VS Code</li>
+                        <li><i class="fas fa-chevron-right text-primary-400 mr-2 text-xs"></i>Visual Studio</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets" class="py-20 px-4">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">Mes <span class="text-primary-400">projets</span></h2>
+            <div class="w-20 h-1 bg-primary-500 mx-auto mb-12 rounded-full"></div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-primary-500 transition group">
+                    <div class="h-44 bg-gray-900 flex items-center justify-center overflow-hidden">
+                        <img src="assets/ProjectsPictures/DotnetNiger.png" alt=".NET Niger" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-2">Plateforme Communautaire .NET Niger</h3>
+                        <p class="text-sm text-gray-400 mb-3">Site web communautaire destiné à fédérer, outiller et partager des ressources entre les développeurs .NET au Niger. Rôle : Responsable Frontend.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">Blazor Wasm</span>
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">C#</span>
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">Tailwind CSS</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/AbdoulRaouf2005/DotnetNiger.UI" target="_blank" class="text-sm text-primary-400 hover:text-primary-300 transition"><i class="fab fa-github mr-1"></i>Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-primary-500 transition group">
+                    <div class="h-44 bg-gradient-to-br from-purple-900 to-gray-900 flex items-center justify-center">
+                        <i class="fas fa-shopping-cart text-5xl text-purple-400/50 group-hover:text-purple-400/80 transition"></i>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-2">Plateforme E-Commerce (Nicoshop)</h3>
+                        <p class="text-sm text-gray-400 mb-3">Application web de commerce en ligne complète, de la gestion du catalogue de produits jusqu'au processus de commande.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">Vue.js</span>
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">Bootstrap</span>
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">FontAwesome</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/AbdoulRaouf2005/NICOSHOP" target="_blank" class="text-sm text-primary-400 hover:text-primary-300 transition"><i class="fab fa-github mr-1"></i>Code</a>
+                            <a href="https://nicoshopstore.netlify.app/" target="_blank" class="text-sm text-primary-400 hover:text-primary-300 transition"><i class="fas fa-external-link-alt mr-1"></i>Démo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-primary-500 transition group">
+                    <div class="h-44 bg-gradient-to-br from-teal-900 to-gray-900 flex items-center justify-center">
+                        <i class="fas fa-server text-5xl text-teal-400/50 group-hover:text-teal-400/80 transition"></i>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-2">API REST E-Commerce (Nicoshop)</h3>
+                        <p class="text-sm text-gray-400 mb-3">Moteur backend complet pour une application de commerce électronique, axé sur la performance et la robustesse logique.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">Express.js</span>
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">Supabase</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/AbdoulRaouf2005/Nicoshop_Server" target="_blank" class="text-sm text-primary-400 hover:text-primary-300 transition"><i class="fab fa-github mr-1"></i>Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-primary-500 transition group">
+                    <div class="h-44 bg-gray-900 flex items-center justify-center overflow-hidden">
+                        <img src="assets/ProjectsPictures/Lumin.png" alt="Lumin" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-2">Site Vitrine (Lumin)</h3>
+                        <p class="text-sm text-gray-400 mb-3">Site vitrine moderne pour une agence de design digital, présentant ses services, portfolios et témoignages clients.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">HTML</span>
+                            <span class="px-2 py-1 text-xs bg-primary-600/20 text-primary-300 rounded">CSS</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/AbdoulRaouf2005/LUMIN" target="_blank" class="text-sm text-primary-400 hover:text-primary-300 transition"><i class="fab fa-github mr-1"></i>Code</a>
+                            <a href="https://abdoulraouf2005.github.io/LUMIN/" target="_blank" class="text-sm text-primary-400 hover:text-primary-300 transition"><i class="fas fa-external-link-alt mr-1"></i>Démo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">Me <span class="text-primary-400">contacter</span></h2>
+            <div class="w-20 h-1 bg-primary-500 mx-auto mb-12 rounded-full"></div>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div>
+                    <p class="text-gray-300 mb-8">Vous avez un projet en tête ou souhaitez échanger ? N'hésitez pas à me contacter. Je suis toujours ouvert aux nouvelles opportunités.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center"><i class="fas fa-envelope text-primary-400"></i></div>
+                            <div><p class="text-sm text-gray-400">Email</p><p class="font-medium">abdoulraoufharouna62@gmail.com</p></div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center"><i class="fas fa-phone text-primary-400"></i></div>
+                            <div><p class="text-sm text-gray-400">Téléphone</p><p class="font-medium">+227 97920200</p></div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center"><i class="fas fa-map-marker-alt text-primary-400"></i></div>
+                            <div><p class="text-sm text-gray-400">Localisation</p><p class="font-medium">Niger</p></div>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 mt-8">
+                        <a href="https://github.com/AbdoulRaouf2005" target="_blank" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary-600 transition"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/abdoul-raouf-harouna-moussa-b39147342" target="_blank" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary-600 transition"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <form class="space-y-4">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <input type="text" placeholder="Nom" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-primary-500 focus:outline-none transition text-sm">
+                        <input type="email" placeholder="Email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-primary-500 focus:outline-none transition text-sm">
+                    </div>
+                    <input type="text" placeholder="Sujet" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-primary-500 focus:outline-none transition text-sm">
+                    <textarea rows="4" placeholder="Message" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-primary-500 focus:outline-none transition text-sm resize-none"></textarea>
+                    <button type="submit" class="w-full px-6 py-3 bg-primary-600 hover:bg-primary-500 rounded-lg font-medium transition shadow-lg shadow-primary-600/25"><i class="fas fa-paper-plane mr-2"></i>Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-sm text-gray-500">&copy; 2026 Abdoul Raouf Harouna. Tous droits réservés.</p>
+            <a href="#" class="text-2xl font-bold text-white tracking-tight">&lt;<span class="text-primary-400">Dev</span> /&gt;</a>
+            <p class="text-sm text-gray-500">Designé et développé avec <i class="fas fa-heart text-red-500"></i></p>
+        </div>
+    </footer>
+    <!-- Mobile Menu Toggle -->
+    <script src="main.js"></script>
+</body>
+</html>
