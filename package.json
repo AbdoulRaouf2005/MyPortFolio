@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "dev": "npx tailwindcss -i ./css/Input.css -o ./css/Output.css --watch",
+    "build": "npx tailwindcss -i ./css/Input.css -o ./css/Output.css --minify"
+  },
   "devDependencies": {
     "tailwindcss": "^3.4.19"
   }
